@@ -1,6 +1,6 @@
 # Tic-Tac-Toe (Python)
 
-**Kurzfassung (Deutsch):** Ein konsolenbasiertes Tic-Tac-Toe-Spiel in Python – Mensch (O) gegen Computer (X). Das Grundgerüst stammt aus dem Cisco Networking Academy Kurs "Python Essentials 1" (Abschlussprojekt), der Computer-Gegner wurde von mir eigenständig erweitert: Statt rein zufällig zu ziehen, prüft er zuerst, ob er selbst gewinnen kann, dann ob er den Spieler blockieren muss, und zieht erst danach zufällig. Details dazu im Abschnitt "Beyond the Course Task" weiter unten.
+**Kurzfassung (Deutsch):** Ein konsolenbasiertes Tic-Tac-Toe-Spiel in Python – Mensch (O) gegen Computer (X). Das Grundgerüst stammt aus dem Cisco Networking Academy Kurs "Python Essentials 1" (Abschlussprojekt), der Computer-Gegner wurde von mir eigenständig erweitert: Statt rein zufällig zu ziehen, prüft er zuerst, ob er selbst gewinnen kann, dann ob er den Spieler blockieren muss, und zieht erst danach zufällig. Details dazu befinden sich im Abschnitt "Beyond the Course Task" weiter unten.
 
 ---
 
